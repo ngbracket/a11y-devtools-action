@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.5.0 (2026-12-13)
+
+Runs `@ngbracket/a11y-devtools` 0.22.0 by default. NgBracket components (`Ngbr*`) are now in the default `framework-prefixes`, next to Nebular, Angular Material and the CDK, so a finding inside an NgBracket component is reported against your component that uses it.
+
+Upgrading can fail a workflow that uses a `baseline`. Findings that were reported against an `Ngbr*` component now carry your component's name, so they no longer match the baseline and show as new. Update the baseline after upgrading, or set `framework-prefixes: Nb,Mat,Cdk,Mdc` to keep the old attribution until you do.
+
 ## 1.4.0 (2026-11-26)
 
 Runs `@ngbracket/a11y-devtools` 0.21.0 by default, which adds three checks that run with no input and one you turn on.
