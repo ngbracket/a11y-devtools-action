@@ -80,13 +80,13 @@ The comment then shows new, fixed and unchanged counts and lists only the new fi
 | `id-references` | `true` | Report an `aria-labelledby` or `aria-describedby` that names an id with no element, as [ngbr/missing-id-reference](https://ngbracket.com/tools/a11y-devtools/docs/missing-id-reference). Set `false` to turn it off. |
 | `input-purpose` | `true` | Report name, email, phone and address fields with no `autocomplete` attribute, as [ngbr/missing-autocomplete](https://ngbracket.com/tools/a11y-devtools/docs/missing-autocomplete). Set `false` to turn it off. |
 | `tags` | | Comma-separated axe tags to limit the rules, e.g. `wcag22aa,best-practice`. |
-| `framework-prefixes` | | Component-name prefixes to treat as third-party primitives, e.g. `Mat,Cdk,Nz`. |
+| `framework-prefixes` | | Component-name prefixes to treat as third-party primitives, e.g. `Mat,Cdk,Nz`. Empty uses the devtools default, `Ngbr,Nb,Mat,Cdk,Mdc`. |
 | `serve-timeout` | `180` | Seconds to wait for the dev server. A failed Angular build stops the scan straight away. |
 | `wait` | `1500` | Milliseconds to wait after each page loads. |
 | `comment` | `true` | Comment on pull requests. |
 | `upload-artifact` | `true` | Upload the reports. |
 | `artifact-name` | `a11y-report` | Artifact name. It must be unique in the workflow run, so a matrix or a second scan needs its own, e.g. `a11y-report-${{ matrix.app }}`. Each name also gets its own comment. |
-| `devtools-version` | `0.21.0` | Version of `@ngbracket/a11y-devtools` to run. |
+| `devtools-version` | `0.22.0` | Version of `@ngbracket/a11y-devtools` to run. |
 | `playwright-version` | `1.63.0` | Version of Playwright to run the browser with. |
 | `browser-deps` | `auto` | Linux only. `auto` installs Chromium's system packages only when the browser can't start without them. `always` installs them on every run. See [How it installs](#how-it-installs). |
 | `github-token` | `github.token` | Token for the comment. |
